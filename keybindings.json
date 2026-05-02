@@ -1,0 +1,19 @@
+[
+  {
+    "key": "ctrl+e",
+    "command": "file-browser.open",
+    "when": "!terminalFocus"
+  },
+  {
+    "key": "ctrl+alt+g",
+    "command": "gitlens.showCommitSearch"
+  },
+  {
+    "key": "ctrl+g",
+    "command": "-workbench.action.gotoLine"
+  },
+  {
+    "key": "ctrl+g",
+    "command": "gitlens.gitCommands"
+  }
+]

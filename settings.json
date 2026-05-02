@@ -1,0 +1,199 @@
+{
+  // ---------- Syntax Highlighting ----------
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": [
+          "comment",
+          "keyword",
+          "variable.language",
+          "entity.other.attribute-name.html",
+          "entity.other.attribute-name",
+          "keyword.control",
+          "storage.type",
+          "comment.block",
+          "comment.line"
+        ],
+        "settings": {
+          "fontStyle": ""
+        }
+      }
+    ]
+  },
+
+  // ---------- Custom CSS / JS Injection ----------
+  // Requires an extension such as Custom CSS and JS Loader.
+  "vscode_custom_css.imports": [
+    "file:///Users/awinashawasthy/Documents/vscode-css/vscode-custom.css",
+    "file:///Users/awinashawasthy/Documents/vscode-css/vscode-script.js"
+    ],
+
+  // ---------- Window / Frame ----------
+  "window.customTitleBarVisibility": "auto",
+  "window.titleBarStyle": "custom",
+  "window.commandCenter": false,
+  "window.menuBarVisibility": "hidden",
+  "workbench.layoutControl.enabled": false,
+  "custom-ui-style.electron": {
+    "titleBarStyle": "hiddenInset",
+    "trafficLightPosition": {
+      "x": 20,
+      "y": 16
+    },
+    "backgroundColor": "#00000000"
+  },
+  // ---------- Theme / Layout ----------
+  "workbench.colorTheme": "Ayu One Dark Pro | Dark Bordered",
+  "workbench.iconTheme": "catppuccin-latte",
+  "workbench.sideBar.location": "left",
+  "workbench.tree.enableStickyScroll": false,
+
+  // ---------- Source Control / Workspace ----------
+ "git.autofetch": true,
+ "projectManager.autoDiscover": [
+  "C:/"
+],
+"projectManager.autoDiscoverRecursive": true,
+"projectManager.git.baseFolders": [
+  "C:/"
+],
+"projectManager.vscode.baseFolders": [
+  "C:/"
+],
+
+"chat.viewSessions.orientation": "stacked",
+"workbench.activityBar.location": "hidden",
+"workbench.statusBar.visible": false,
+
+  // ---------- Quick Open / Palette Styling ----------
+  "workbench.colorCustomizations": {
+    "editorWidget.background": "#051a20CC",
+    "quickInput.background": "#051a20",
+    "quickInput.foreground": "#7DADB8",
+    "quickInputTitle.background": "#062028",
+    "quickInputList.focusBackground": "#0D3540",
+    "quickInputList.focusForeground": "#9DCBD4",
+    "quickInputList.focusIconForeground": "#4EC9D8",
+    "quickInputList.focusOutline": "#2B6A7855",
+    "pickerGroup.foreground": "#3D7A88",
+    "pickerGroup.border": "#1d4f58",
+    "input.background": "#08161b",
+    "input.foreground": "#7DADB8",
+    "list.activeSelectionForeground": "#9DCBD4",
+    "list.inactiveSelectionForeground": "#6A9BA5",
+    "list.focusForeground": "#9DCBD4",
+    "descriptionForeground": "#6f807a",
+    "input.placeholderForeground": "#6d8078",
+    "input.border": "#2b6d78",
+    "inputOption.activeBorder": "#4d98a6",
+    "statusBar.background": "#0A2030",
+    "statusBar.foreground": "#EAF4F9",
+    "statusBar.border": "#174259",
+    "statusBar.noFolderBackground": "#0C2638",
+    "statusBar.debuggingBackground": "#4A2D00",
+    "statusBar.debuggingForeground": "#FFF6E8",
+    "statusBarItem.hoverBackground": "#2A6C86",
+    "statusBarItem.prominentBackground": "#3A88A6",
+    "statusBarItem.prominentForeground": "#FFFFFF",
+    "statusBarItem.prominentHoverBackground": "#50A5C6",
+    "statusBarItem.remoteBackground": "#6A4E15",
+    "statusBarItem.remoteForeground": "#FFF3D9",
+    "statusBarItem.warningBackground": "#8B5E14",
+    "statusBarItem.errorBackground": "#8E2430",
+    "statusBarItem.compactHoverBackground": "#2E728E",
+    "panel.background": "#071A20",
+    "panel.border": "#133640",
+    "chat.requestBackground": "#0B232B",
+    "chat.requestBorder": "#17414C",
+    "chat.slashCommandBackground": "#123842",
+    "chat.slashCommandForeground": "#C8E3EA",
+    "chat.editedFileBackground": "#102E36",
+    "chat.editedFileForeground": "#A8C7CF"
+  },
+
+  // ---------- Editor Behavior ----------
+  "editor.minimap.enabled": false,
+  "editor.copyWithSyntaxHighlighting": false,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "editor.emptySelectionClipboard": false,
+  "workbench.editor.enablePreview": false,
+  "window.newWindowDimensions": "inherit",
+  "editor.multiCursorModifier": "ctrlCmd",
+  "files.trimTrailingWhitespace": true,
+  "diffEditor.renderSideBySide": false,
+  "editor.snippetSuggestions": "top",
+  "editor.detectIndentation": false,
+  "window.nativeFullScreen": true,
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+  "workbench.editor.showTabs": "none",
+
+  // ---------- Readability / Navigation ----------
+  "editor.lineNumbers": "on",
+  "editor.guides.indentation": true,
+  "editor.renderWhitespace": "none",
+  "breadcrumbs.enabled": false,
+  "scm.diffDecorations": "none",
+  "editor.hover.delay": 1500,
+  "editor.hover.enabled": "on",
+  "editor.matchBrackets": "never",
+  "workbench.tips.enabled": false,
+  "editor.colorDecorators": false,
+  "git.decorations.enabled": false,
+  "workbench.startupEditor": "none",
+  "editor.lightbulb.enabled": "off",
+  "editor.selectionHighlight": false,
+  "editor.overviewRulerBorder": false,
+  "editor.renderLineHighlight": "line",
+  "editor.occurrencesHighlight": "off",
+  "problems.decorations.enabled": false,
+  "editor.renderControlCharacters": false,
+  "editor.hideCursorInOverviewRuler": true,
+  "editor.gotoLocation.multipleReferences": "goto",
+  "editor.gotoLocation.multipleDefinitions": "goto",
+  "editor.gotoLocation.multipleDeclarations": "goto",
+  "workbench.editor.enablePreviewFromQuickOpen": true,
+
+  // ---------- Quick Open Recommendations ----------
+  "search.quickOpen.history": 30,
+  "search.quickOpen.includeHistory": true,
+  "workbench.quickOpen.history": 30,
+  "editor.gotoLocation.multipleImplementations": "goto",
+  "editor.gotoLocation.multipleTypeDefinitions": "goto",
+
+  // Keep the Command Palette compact and avoid extra suggested commands.
+  "workbench.commandPalette.history": 1,
+  "workbench.commandPalette.experimental.suggestCommands": false,
+
+  // ---------- Typography ----------
+  "editor.fontFamily": "JetBrains Mono",
+  "editor.fontSize": 13,
+  "editor.lineHeight": 32,
+  "editor.fontLigatures": true,
+  "editor.suggestFontSize": 10,
+  "editor.inlineSuggest.fontFamily": "JetBrains Mono",
+  "editor.suggestLineHeight": 30,
+
+  // ---------- Search ----------
+  "search.useIgnoreFiles": false,
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/vendor": true,
+    "**/public": true,
+    "**/package-lock.json": true,
+    "storage": true
+
+},
+"workbench.productIconTheme": "material-product-icons",
+"gitlens.ai.model": "vscode",
+"gitlens.ai.vscode.model": "copilot:gpt-4.1",
+
+  "gitlens.currentLine.enabled": true,
+  "gitlens.hovers.currentLine.over": "line",
+  "gitlens.codeLens.enabled": true,
+  "gitlens.blame.format": "${author}, ${timeAgo} • ${message}",
+"gitlens.heatmap.enabled": true,
+"git.blame.editorDecoration.enabled": true,
+"aws.cloudformation.telemetry.enabled": false
+}
